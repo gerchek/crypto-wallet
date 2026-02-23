@@ -1,0 +1,12 @@
+/vendor
+/node_modules
+/.env
+/storage/*.key
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+/storage/logs/*
+.phpunit.result.cache
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
